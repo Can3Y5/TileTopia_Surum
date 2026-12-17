@@ -1,6 +1,6 @@
 # 🏰 TileTopia — Resmi Dağıtım & Güncelleme Merkezi
 
-[![Current Version](https://img.shields.io/badge/Sürüm-v1.3.3-brightgreen.svg)](https://github.com/Can3Y5/TileTopia_Surum/releases/latest)
+[![Current Version](https://img.shields.io/badge/Sürüm-v1.3.4-brightgreen.svg)](https://github.com/Can3Y5/TileTopia_Surum/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20Windows-blue.svg)](https://github.com/Can3Y5/TileTopia_Surum/releases/latest)
 [![License](https://img.shields.io/badge/Lisans-Proprietary-red.svg)](https://github.com/Can3Y5/TileTopia_Surum)
 
@@ -12,14 +12,14 @@
 
 ---
 
-## 📲 İndirme Bağlantıları (v1.3.3)
+## 📲 İndirme Bağlantıları (v1.3.4)
 
 En son kararlı sürümü aşağıdaki bağlantılardan indirebilirsiniz:
 
 | Platform | Dosya | Açıklama | İndir |
 | :--- | :--- | :--- | :--- |
-| 📱 **Android** | `TileTopia.apk` | Android 8.0+ telefon ve tabletler için doğrudan kurulum paketi (~4 MB) | [⬇️ APK İndir](https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.3/TileTopia.apk) |
-| 🖥️ **Windows** | `TileTopia.exe` | Windows 10/11 için kurulumsuz, taşınabilir (portable) sürüm (~74 MB) | [⬇️ EXE İndir](https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.3/TileTopia.exe) |
+| 📱 **Android** | `TileTopia.apk` | Android 8.0+ telefon ve tabletler için doğrudan kurulum paketi (~4 MB) | [⬇️ APK İndir](https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.4/TileTopia.apk) |
+| 🖥️ **Windows** | `TileTopia.exe` | Windows 10/11 için kurulumsuz, taşınabilir (portable) sürüm (~74 MB) | [⬇️ EXE İndir](https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.4/TileTopia.exe) |
 
 *Tüm geçmiş sürümler ve sürüm notları için [Releases](https://github.com/Can3Y5/TileTopia_Surum/releases) sayfasını ziyaret edebilirsiniz.*
 
@@ -41,7 +41,7 @@ En son kararlı sürümü aşağıdaki bağlantılardan indirebilirsiniz:
 
 ---
 
-## 📋 Sürüm Notları (v1.3.3)
+## 📋 Sürüm Notları (v1.3.4)
 
 - **Vuruş Darbe Efektleri:** Karakter vuruşları hissedilir animasyonlar, kıvılcım ve şok halkaları ile netleştirildi.
 - **Menzilli Mermi Fiziği:** Okçu ve mancınıklar için 3B yörüngeli mermiler eklendi.
