@@ -1,8 +1,8 @@
 {
-  "version": "1.3.5",
-  "name": "TileTopia v1.3.5 - Kayıt Sistemi, Orman İnleri & Hata Düzeltmeleri",
-  "releaseNotes": "Tam Kayıt/Devam Et sistemi (otomatik kayıt, 3 manuel yuva, JSON dışa/içe aktarma), saldırılabilir ve patlatılabilir 16 Canlı 3B Orman İnleri, sisin içinden çıkanlar dahil sırayla izlenen düşman ve yaratık hamleleri, kare tıklamasında önce asker seçimi ve 10 hata düzeltmesi (Blitz 15 tur limiti, AI teknoloji önkoşulları, buz çözülmesi kurtarma, WebGL temizliği vb.).",
+  "version": "1.3.6",
+  "name": "TileTopia v1.3.6 - Oynanış & Denge, Sabit Android İmza ve Teknik Temizlik",
+  "releaseNotes": "Android APK artık sabit sertifika ve artan versionCode ile silmeden güncellenebilir (v1.3.5'ten tek seferlik temiz kurulum sonrası). Saldırı hasar/misilleme önizlemesi, Sıradaki Birlik (Tab) butonu, Özgür Ruh/Ruhçuluk/İnşaat/Ticaret teknoloji yetenekleri, gerçek savunma bonusları, Luxidoor/Zombi/kıtlık dengesi, daha akıllı AI şehir eğitimi ve orman av hayvanı 3B model düzeltmesi eklendi.",
   "publishedAt": "2026-12-18",
-  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.5/TileTopia.apk",
-  "exeUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.5/TileTopia.exe"
+  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.6/TileTopia.apk",
+  "exeUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.6/TileTopia.exe"
 }
