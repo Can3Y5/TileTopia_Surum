@@ -1,8 +1,8 @@
 {
-  "version": "1.3.4",
-  "name": "TileTopia v1.3.4 - Bot Hamleleri Görünürlük Düzeltmesi",
-  "releaseNotes": "Botların tüm hamleleri artık adım adım izlenir (görünürlük hatası düzeltildi). Önceki: Karakterlerin vuruşları hissedilir darbe efektleri (kesik halkası, kıvılcımlar, geriye sarsılma, parlama, hasar rakamları, menzilli mermi fiziği, ekran sarsıntısı) ile zenginleştirildi. Botların tüm eylemleri adım adım kamera odaklamasıyla izlenebilir hale getirildi (Hızlı Geç seçeneği ile birlikte).",
-  "publishedAt": "2026-11-10",
-  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.4/TileTopia.apk",
-  "exeUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.4/TileTopia.exe"
+  "version": "1.3.5",
+  "name": "TileTopia v1.3.5 - Kayıt Sistemi, Orman İnleri & Hata Düzeltmeleri",
+  "releaseNotes": "Tam Kayıt/Devam Et sistemi (otomatik kayıt, 3 manuel yuva, JSON dışa/içe aktarma), saldırılabilir ve patlatılabilir 16 Canlı 3B Orman İnleri, sisin içinden çıkanlar dahil sırayla izlenen düşman ve yaratık hamleleri, kare tıklamasında önce asker seçimi ve 10 hata düzeltmesi (Blitz 15 tur limiti, AI teknoloji önkoşulları, buz çözülmesi kurtarma, WebGL temizliği vb.).",
+  "publishedAt": "2026-12-18",
+  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.5/TileTopia.apk",
+  "exeUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.5/TileTopia.exe"
 }
