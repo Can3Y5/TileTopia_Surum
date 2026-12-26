@@ -1,6 +1,6 @@
 # 🏰 TileTopia — Resmi Dağıtım & Güncelleme Merkezi
 
-[![Current Version](https://img.shields.io/badge/Sürüm-v1.3.7-brightgreen.svg)](https://github.com/Can3Y5/TileTopia_Surum/releases/latest)
+[![Current Version](https://img.shields.io/badge/Sürüm-v1.3.8-brightgreen.svg)](https://github.com/Can3Y5/TileTopia_Surum/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20Windows-blue.svg)](https://github.com/Can3Y5/TileTopia_Surum/releases/latest)
 [![License](https://img.shields.io/badge/Lisans-Proprietary-red.svg)](https://github.com/Can3Y5/TileTopia_Surum)
 
@@ -12,14 +12,14 @@
 
 ---
 
-## 📲 İndirme Bağlantıları (v1.3.7)
+## 📲 İndirme Bağlantıları (v1.3.8)
 
 En son kararlı sürümü aşağıdaki bağlantılardan indirebilirsiniz:
 
 | Platform | Dosya | Açıklama | İndir |
 | :--- | :--- | :--- | :--- |
-| 📱 **Android** | `TileTopia.apk` | Android 8.0+ telefon ve tabletler için doğrudan kurulum paketi (~4 MB) | [⬇️ APK İndir](https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.7/TileTopia.apk) |
-| 🖥️ **Windows** | `TileTopia.exe` | Windows 10/11 için kurulumsuz, taşınabilir (portable) sürüm (~74 MB) | [⬇️ EXE İndir](https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.7/TileTopia.exe) |
+| 📱 **Android** | `TileTopia.apk` | Android 8.0+ telefon ve tabletler için doğrudan kurulum paketi (~4 MB) | [⬇️ APK İndir](https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.8/TileTopia.apk) |
+| 🖥️ **Windows** | `TileTopia.exe` | Windows 10/11 için kurulumsuz, taşınabilir (portable) sürüm (~75 MB) | [⬇️ EXE İndir](https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.8/TileTopia.exe) |
 
 *Tüm geçmiş sürümler ve sürüm notları için [Releases](https://github.com/Can3Y5/TileTopia_Surum/releases) sayfasını ziyaret edebilirsiniz.*
 
@@ -27,6 +27,7 @@ En son kararlı sürümü aşağıdaki bağlantılardan indirebilirsiniz:
 
 ## ✨ Öne Çıkan Özellikler
 
+- 🎨 **Yeni Uygulama İkonu:** Android (launcher & adaptive), Windows (EXE & pencere) ve Web/PWA için özel TileTopia ikonu.
 - ⏳ **Kayan Tur Çizelgesi & Rastgele Mevsimler:** Sabit beyaz üçgen altında sola kayan 4 turluk mevsim döngüsü; her oyunda rastgele başlangıç mevsimi ve sıra.
 - 💾 **Kayıt / Devam Et Sistemi:** Otomatik kayıt, 3 manuel yuva ve JSON dışa/içe aktarma.
 - ⚔️ **Hissedilir Vuruş Darbe Efektleri:** Yakın dövüş hücumu, kıvılcım patlaması, 3B parabolik mermiler, kamera sarsıntısı ve saldırı/misilleme önizlemesi.
@@ -36,8 +37,6 @@ En son kararlı sürümü aşağıdaki bağlantılardan indirebilirsiniz:
 
 ---
 
-## 📋 Sürüm Notları (v1.3.7)
+## 📋 Sürüm Notları (v1.3.8)
 
-- **Sabit Üçgenli Kayan Tur Çizelgesi:** Üstteki beyaz üçgen sabit durur; her tur sola kayarak geçmiş turlar sol kenardan kaybolur ve mevsim emojileri atlanmaz.
-- **4 Turluk Mevsim Döngüsü:** Her mevsim 4 tur sürer (toplam 16 turluk döngü).
-- **Rastgele Başlangıç & Mevsim Sırası:** Her yeni oyunda başlangıç mevsimi ve sıra rastgele belirlenir; kışla başlayan oyunlarda sular Tur 1'de donmuş gelir.
+- **Yeni Uygulama İkonu:** Savaşçı, kale ve altın yıldızlı yeni TileTopia ikonu Android, Windows ve Web/PWA platformlarına eklendi.

@@ -1,8 +1,8 @@
 {
-  "version": "1.3.7",
-  "name": "TileTopia v1.3.7 - Kayan Tur Çizelgesi & Rastgele Mevsim Döngüsü",
-  "releaseNotes": "Üst HUD tur göstergesi sabit beyaz üçgen altında sola kayan şerit olarak yenilendi (emojiler atlanmadan her tur eşit genişlikte gösterilir, geçmiş turlar solda kaybolur). Mevsim süresi 4 tura çıkarıldı ve her oyun için başlangıç mevsimi ile mevsim sırası rastgele seçilir hale getirildi (kışla başlayan oyunlarda sular Tur 1'de donmuş başlar).",
+  "version": "1.3.8",
+  "name": "TileTopia v1.3.8 - Yeni Uygulama İkonu",
+  "releaseNotes": "TileTopia artık yeni özel uygulama ikonuna sahip! Android (launcher ve adaptive ikon), Windows (EXE ve pencere ikonu) ve Web/PWA (favicon, manifest ve Apple Touch Icon) tüm platformlarda güncellendi.",
   "publishedAt": "2026-12-27",
-  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.7/TileTopia.apk",
-  "exeUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.7/TileTopia.exe"
+  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.8/TileTopia.apk",
+  "exeUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.8/TileTopia.exe"
 }
