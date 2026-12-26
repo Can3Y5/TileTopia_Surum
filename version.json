@@ -1,8 +1,8 @@
 {
-  "version": "1.3.6",
-  "name": "TileTopia v1.3.6 - Oynanış & Denge, Sabit Android İmza ve Teknik Temizlik",
-  "releaseNotes": "Android APK artık sabit sertifika ve artan versionCode ile silmeden güncellenebilir (v1.3.5'ten tek seferlik temiz kurulum sonrası). Saldırı hasar/misilleme önizlemesi, Sıradaki Birlik (Tab) butonu, Özgür Ruh/Ruhçuluk/İnşaat/Ticaret teknoloji yetenekleri, gerçek savunma bonusları, Luxidoor/Zombi/kıtlık dengesi, daha akıllı AI şehir eğitimi ve orman av hayvanı 3B model düzeltmesi eklendi.",
-  "publishedAt": "2026-12-18",
-  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.6/TileTopia.apk",
-  "exeUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.6/TileTopia.exe"
+  "version": "1.3.7",
+  "name": "TileTopia v1.3.7 - Kayan Tur Çizelgesi & Rastgele Mevsim Döngüsü",
+  "releaseNotes": "Üst HUD tur göstergesi sabit beyaz üçgen altında sola kayan şerit olarak yenilendi (emojiler atlanmadan her tur eşit genişlikte gösterilir, geçmiş turlar solda kaybolur). Mevsim süresi 4 tura çıkarıldı ve her oyun için başlangıç mevsimi ile mevsim sırası rastgele seçilir hale getirildi (kışla başlayan oyunlarda sular Tur 1'de donmuş başlar).",
+  "publishedAt": "2026-12-27",
+  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.7/TileTopia.apk",
+  "exeUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.7/TileTopia.exe"
 }
