@@ -1,8 +1,9 @@
 {
-  "version": "1.4.2",
-  "name": "TileTopia v1.4.2 - Zindan Fizik Tuzakları, Ödül/Risk Odaları & 7 Yeni Düşman",
-  "releaseNotes": "Macera ve Co-Op MultiAdventure zindanları tamamen yenilendi: katı taş duvarlardan oyulmuş oda-koridor yapısı (Büyük Salon, Tüccar Kampı, Esir Hücresi, Pusu Odası, Hazine Mahzeni ve tek girişli Boss Arenası), Boss ters BFS yapay zekâsı/duvar yıkma/çağırma, ateş-ok-kaya tuzakları, momentum çarpışmalı 5 karelik çekim tuzağı, 3 karede tetiklenen dairesel zehirli sis ve 5 kare içinde bağlı tahliye kolu, gerçek karartma (1 kare görüş, karanlık perde ve kızıl gözler). 6 yeni fizik tuzağı eklendi: Kaygan Zindan Buzu (2 kare/tur), Zıplatan Yaylı Platform, itilebilir/zincirleme Barut Fıçısı (düşmanlar da kullanır), iletken sığ su + yıldırım tuzağı, yalnızca 5. turdan 1 tur önce görünen görünmez çivili Mıknatıs Tuzağı ve yanıcı yağ birikintileri. 6 yeni ödül/risk mekaniği (Çöken Hazine Odası, Kan Sunağı, 5 turluk Karanlık Mühür ve sis açıldıkça görünen en yakın 3 hazinenin perili yolu, Kumarbaz Goblini, Lanetli Zincirli Sandık, mühürlü Zamanlı Alev Kapısı) ile 7 yeni taktiksel düşman (Barut Goblini, Dev Örümcek, Kalkanlı Golem, Zindan Hayaleti, Nekromanser, Element Büyücüsü, Kancalı Gardiyan) eklendi. Mobil üst rozet taşması ve harita nesne çakışmaları tamamen giderildi.",
-  "publishedAt": "2026-12-27",
-  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.2/TileTopia.apk",
-  "exeUrl": ""
+    "version":  "1.4.3",
+    "name":  "TileTopia v1.4.3 - Yeni Mobil Arayüz, Canlı Zindan Tüccarı, İskeletler \u0026 Co-Op Kuralları",
+    "releaseNotes":  "TileTopia v1.4.3 Güncelleme Notları (Sadece Android APK)\n\n- Dengeli Mobil Arayüz: Alt bar artık tek hizada 5 butonla (Tech Tree, Game Stats, Settings, Next Unit, End Turn) açılıyor; birim/kare paneli açılınca alt bar otomatik gizlenip boşa tıklayınca geri geliyor.\n- Canlı 3B Zindan Tüccarı: 40 HP, 9 saldırı ve 3 menzil ile gerçek karakter olarak doğar. Alışveriş yapılabilir veya saldırılabilir; zombilere uzaktan tek atar, Boss ile birbirleriyle ilgilenmezler.\n- Nekromanser \u0026 İskelet Dengesi: Nekromanser yalnızca oyuncu yakındayken ve fark edildiğinde 3 turda bir en fazla 2 adet az canlı İskelet (4 HP) çağırır.\n- Görünmez Tuzaklar \u0026 Güvenli Destek Doğumu: Zemin tuzakları ve yaylı platformlar tetiklenene kadar görünmez; destek birlikleri kaya, tuzak veya tehlikeli karelerde doğmaz.\n- MultiAdventure Başlangıç Kuralları: 2 kişide maç başı asker sayısı seçimi (2 asker = +10 yıldız bonus, 3 veya 4 asker = normal), 3–4 kişide 2\u0027şer asker, 5–8 kişide 1\u0027er asker +4 yıldız bonus.\n- Zindan Görsel \u0026 Ses İyileştirmeleri: Minecraft tarzı şalter kolu, dekoratif yosun/çatlak/mantar/meşale detayları, doğum noktasına bakan açılış kamerası, arka plana alınca müzik tekrarı düzeltmesi, ana menü kırmızı parlama düzeltmesi ve uzatılmış mevsim süreleri.",
+    "publishedAt":  "2026-12-28",
+    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.3/TileTopia.apk",
+    "exeUrl":  "",
+    "commit":  "a90e19b6e33e4f44c064204c443a4fbf9a630d1d"
 }
