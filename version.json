@@ -1,8 +1,8 @@
 {
-  "version": "1.4.1",
-  "name": "TileTopia v1.4.1 - Keşif Modlarına Çoklu Biyom, Biyom Duvarları & Keşif Ödülleri",
-  "releaseNotes": "Macera ve Co-Op MultiAdventure keşif modları artık harita boyutuna göre 4 ila 10 farklı biyom bölgesiyle üretiliyor (14×14: 4, 18×18: 5, 22×22: 6, 26×26: 7, 32×32: 8, 40×40: 10 biyom). 12 biyoma özgü labirent duvar ve siper renkleri (Volkanik Kül kor parıltılı duvarlar), biyoma uygun manzara dağ/su kareleri, biyom eğilimli tuzaklar ve muhafızlar eklendi. Her yeni biyomu ilk kez keşfettiğinde +3 Yıldız ve +50 Puan ödülü verilir, üstteki rozette ilerleme (X/Y) gösterilir ve tüm hedefler (anahtar, şifa çeşmeleri, sunak) BFS erişilebilirlik doğrulamasıyla güvenceye alınır. Kare ve yapı bilgi çekmecesinde biyom adı, Kadim Hazine Sunağı, Kilitli Kapı ve Şifa Çeşmesi açıklamaları gösterilir.",
+  "version": "1.4.2",
+  "name": "TileTopia v1.4.2 - Zindan Fizik Tuzakları, Ödül/Risk Odaları & 7 Yeni Düşman",
+  "releaseNotes": "Macera ve Co-Op MultiAdventure zindanları tamamen yenilendi: katı taş duvarlardan oyulmuş oda-koridor yapısı (Büyük Salon, Tüccar Kampı, Esir Hücresi, Pusu Odası, Hazine Mahzeni ve tek girişli Boss Arenası), Boss ters BFS yapay zekâsı/duvar yıkma/çağırma, ateş-ok-kaya tuzakları, momentum çarpışmalı 5 karelik çekim tuzağı, 3 karede tetiklenen dairesel zehirli sis ve 5 kare içinde bağlı tahliye kolu, gerçek karartma (1 kare görüş, karanlık perde ve kızıl gözler). 6 yeni fizik tuzağı eklendi: Kaygan Zindan Buzu (2 kare/tur), Zıplatan Yaylı Platform, itilebilir/zincirleme Barut Fıçısı (düşmanlar da kullanır), iletken sığ su + yıldırım tuzağı, yalnızca 5. turdan 1 tur önce görünen görünmez çivili Mıknatıs Tuzağı ve yanıcı yağ birikintileri. 6 yeni ödül/risk mekaniği (Çöken Hazine Odası, Kan Sunağı, 5 turluk Karanlık Mühür ve sis açıldıkça görünen en yakın 3 hazinenin perili yolu, Kumarbaz Goblini, Lanetli Zincirli Sandık, mühürlü Zamanlı Alev Kapısı) ile 7 yeni taktiksel düşman (Barut Goblini, Dev Örümcek, Kalkanlı Golem, Zindan Hayaleti, Nekromanser, Element Büyücüsü, Kancalı Gardiyan) eklendi. Mobil üst rozet taşması ve harita nesne çakışmaları tamamen giderildi.",
   "publishedAt": "2026-12-27",
-  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.1/TileTopia.apk",
+  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.2/TileTopia.apk",
   "exeUrl": ""
 }
