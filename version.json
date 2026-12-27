@@ -1,8 +1,8 @@
 {
-  "version": "1.3.9",
-  "name": "TileTopia v1.3.9 - Yenilenen Ana Menü, 12 Özgün Kabile & Koyu Android Çubuğu",
-  "releaseNotes": "Ana menü canlı dönen 3B yüzen ada arka planı, temiz tipografik başlık, 3'lü cam ikon butonları (Kayıtlar, Ayarlar, Rehber), yumuşak giriş animasyonları ve kompakt sürüm çubuğuyla yenilendi. 12 özgün TileTopia kabilesi (Kuroda, Aurelia, Nordheim, Rihla, Korali, Sylvan, Opalia, Obsidya, Sunjata, Zenyra, Plumara, Samarra) eklendi. Android navigasyon ve durum çubuğu koyu temaya (#05070e) uyarlandı. Oyun bittiğinde Devam Et kaydı temizlenir ve ana menü güncelleme kartı her zaman güncel sürüm notlarını tek satırlı başlıkla gösterir.",
+  "version": "1.3.10",
+  "name": "TileTopia v1.3.10 - Tam Ekran, Krallık Rütbeleri, 40×40 Harita, 3B Grafik & Ses Yükseltmesi",
+  "releaseNotes": "Android tam ekran modu (üst bildirim ve alt navigasyon çubukları gizlenir, kaydırınca geçici görünür) ve geri tuşu koruması eklendi. Kabileler şehir sayısı ve seviyesine göre Beylik, Krallık, İmparatorluk ve Yüce İmparatorluk rütbelerine yükselir. Harita boyutları 40×40'a, rakip sayısı 8'e, şehir sınır genişlemesi 4'e çıkarıldı ve daha yakın zoom desteği eklendi. Keşfedilmemiş alanlar yumuşak bulutlu yeni sis ile yenilendi. Üst HUD tek satıra sığdırıldı ve alt çubuk ortalandı. Araziye duyarlı adım sesleri, süvari/dev sesleri ve uyumlu fetih sesi eklendi. Çiftlik, kereste, maden, liman, orman ve kaynak modelleri çok parçalı 3B olarak yenilendi. Kendi askerin durduğu kareden kaynak toplanabilir, düşman durduğunda engellenir.",
   "publishedAt": "2026-12-27",
-  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.9/TileTopia.apk",
-  "exeUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.9/TileTopia.exe"
+  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.10/TileTopia.apk",
+  "exeUrl": ""
 }
