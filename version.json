@@ -1,8 +1,8 @@
 {
-  "version": "1.3.10",
-  "name": "TileTopia v1.3.10 - Tam Ekran, Krallık Rütbeleri, 40×40 Harita, 3B Grafik & Ses Yükseltmesi",
-  "releaseNotes": "Android tam ekran modu (üst bildirim ve alt navigasyon çubukları gizlenir, kaydırınca geçici görünür) ve geri tuşu koruması eklendi. Kabileler şehir sayısı ve seviyesine göre Beylik, Krallık, İmparatorluk ve Yüce İmparatorluk rütbelerine yükselir. Harita boyutları 40×40'a, rakip sayısı 8'e, şehir sınır genişlemesi 4'e çıkarıldı ve daha yakın zoom desteği eklendi. Keşfedilmemiş alanlar yumuşak bulutlu yeni sis ile yenilendi. Üst HUD tek satıra sığdırıldı ve alt çubuk ortalandı. Araziye duyarlı adım sesleri, süvari/dev sesleri ve uyumlu fetih sesi eklendi. Çiftlik, kereste, maden, liman, orman ve kaynak modelleri çok parçalı 3B olarak yenilendi. Kendi askerin durduğu kareden kaynak toplanabilir, düşman durduğunda engellenir.",
+  "version": "1.4.0",
+  "name": "TileTopia v1.4.0 - Online Multiplayer, Hesaplar, 24sa Mod, 12 Biyom & 4 Yeni Oyun Modu",
+  "releaseNotes": "6 haneli oda koduyla Online Multiplayer (40×40 haritalar için Gzip sıkıştırma, 24/48 saatlik asenkron tur modu ve Aktif Maçlarım listesi) eklendi. Kalıcı oyuncu hesapları (e-posta/misafir girişi, özel isim) ve oyun içi Öneriler panosu geldi. 12 kabileye özgü biyomlar (özel zemin renkleri, 9 ağaç stili, volkanik ve karlı dağlar) eklendi. 4 yeni oyun modu derinleştirildi: Düşen Bloklar (5. turdan sonra düşen kareler, geri itme, arena daralması ve bonuslar), Görev Yarışı (12 gizli görev), Macera ve Co-Op Macera (duvar labirenti, anahtar/kilitli kapı, 3 tuzak türü, şifa sunağı, Zombi Lordu bossu ve takım arkadaşını iyileştirme). Yeni 29 parçalı 3B Zombi Lordu modeli, kalıcı Zombi Lordu rozeti ve tur çizelgesinde 12. tur '?' işareti eklendi. Sis içindeki düşmanlara saldırı engeli, saldırı önizlemesinin kaldırılması, birim için Sırasını Geç butonu, yol bağlantısı gerektiren ticaret kervanları ve vahşi hayvanlara özel saldırı/ölüm sesleri eklendi.",
   "publishedAt": "2026-12-27",
-  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.10/TileTopia.apk",
+  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.0/TileTopia.apk",
   "exeUrl": ""
 }
