@@ -1,8 +1,8 @@
 {
-  "version": "1.3.8",
-  "name": "TileTopia v1.3.8 - Yeni Uygulama İkonu",
-  "releaseNotes": "TileTopia artık yeni özel uygulama ikonuna sahip! Android (launcher ve adaptive ikon), Windows (EXE ve pencere ikonu) ve Web/PWA (favicon, manifest ve Apple Touch Icon) tüm platformlarda güncellendi.",
+  "version": "1.3.9",
+  "name": "TileTopia v1.3.9 - Yenilenen Ana Menü, 12 Özgün Kabile & Koyu Android Çubuğu",
+  "releaseNotes": "Ana menü canlı dönen 3B yüzen ada arka planı, temiz tipografik başlık, 3'lü cam ikon butonları (Kayıtlar, Ayarlar, Rehber), yumuşak giriş animasyonları ve kompakt sürüm çubuğuyla yenilendi. 12 özgün TileTopia kabilesi (Kuroda, Aurelia, Nordheim, Rihla, Korali, Sylvan, Opalia, Obsidya, Sunjata, Zenyra, Plumara, Samarra) eklendi. Android navigasyon ve durum çubuğu koyu temaya (#05070e) uyarlandı. Oyun bittiğinde Devam Et kaydı temizlenir ve ana menü güncelleme kartı her zaman güncel sürüm notlarını tek satırlı başlıkla gösterir.",
   "publishedAt": "2026-12-27",
-  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.8/TileTopia.apk",
-  "exeUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.8/TileTopia.exe"
+  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.9/TileTopia.apk",
+  "exeUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.3.9/TileTopia.exe"
 }
