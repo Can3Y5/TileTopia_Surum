@@ -1,9 +1,9 @@
 {
-    "version":  "1.4.3",
-    "name":  "TileTopia v1.4.3 - Yeni Mobil Arayüz, Canlı Zindan Tüccarı, İskeletler \u0026 Co-Op Kuralları",
-    "releaseNotes":  "TileTopia v1.4.3 Güncelleme Notları (Sadece Android APK)\n\n- Dengeli Mobil Arayüz: Alt bar artık tek hizada 5 butonla (Tech Tree, Game Stats, Settings, Next Unit, End Turn) açılıyor; birim/kare paneli açılınca alt bar otomatik gizlenip boşa tıklayınca geri geliyor.\n- Canlı 3B Zindan Tüccarı: 40 HP, 9 saldırı ve 3 menzil ile gerçek karakter olarak doğar. Alışveriş yapılabilir veya saldırılabilir; zombilere uzaktan tek atar, Boss ile birbirleriyle ilgilenmezler.\n- Nekromanser \u0026 İskelet Dengesi: Nekromanser yalnızca oyuncu yakındayken ve fark edildiğinde 3 turda bir en fazla 2 adet az canlı İskelet (4 HP) çağırır.\n- Görünmez Tuzaklar \u0026 Güvenli Destek Doğumu: Zemin tuzakları ve yaylı platformlar tetiklenene kadar görünmez; destek birlikleri kaya, tuzak veya tehlikeli karelerde doğmaz.\n- MultiAdventure Başlangıç Kuralları: 2 kişide maç başı asker sayısı seçimi (2 asker = +10 yıldız bonus, 3 veya 4 asker = normal), 3–4 kişide 2\u0027şer asker, 5–8 kişide 1\u0027er asker +4 yıldız bonus.\n- Zindan Görsel \u0026 Ses İyileştirmeleri: Minecraft tarzı şalter kolu, dekoratif yosun/çatlak/mantar/meşale detayları, doğum noktasına bakan açılış kamerası, arka plana alınca müzik tekrarı düzeltmesi, ana menü kırmızı parlama düzeltmesi ve uzatılmış mevsim süreleri.",
+    "version":  "1.4.4",
+    "name":  "TileTopia v1.4.4 - Saçaklı Zindanlar, Yeraltı Nehri, 3B Köprüler \u0026 60×60 Harita",
+    "releaseNotes":  "TileTopia v1.4.4 Güncelleme Notları (Sadece Android APK)\n\n- Saçaklı \u0026 Organik Zindanlar: Kare dışı, dışarı uzanan kollu ve girintili çıkıntılı ada silueti; boş dış duvarlar yıldızlı boşluğa açılıp 3B uçurumlar gerçek çevre boyunca çiziliyor.\n- 3 Rastgele Zindan Arketipi: Yeraltı Nehri \u0026 3B Ahşap Köprüler, Büyük Mağara \u0026 Kaya Sütunları ve Klasik Oda-Koridor Labirenti.\n- Rastgele Özellik Havuzu: Nehir, zehir kazanı, karakol kümeleri, tuzak odaları, kaya sütunları, kademeli 3B teras kotları (0/1/2) ve ödül/risk yapıları her oyunda olasılıklı seçiliyor.\n- Yan Yana Görünmez Tuzaklar \u0026 Tuzak Odaları: Yem ganimet etrafında 4–7 adet tetiklenene kadar görünmez zemin tuzağı içeren özel odalar.\n- Daha Büyük Haritalar (48×48 \u0026 60×60): Tek oyunculu, çok oyunculu ve Firebase kurallarında aktif.",
     "publishedAt":  "2026-12-28",
-    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.3/TileTopia.apk",
+    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.4/TileTopia.apk",
     "exeUrl":  "",
-    "commit":  "a90e19b6e33e4f44c064204c443a4fbf9a630d1d"
+    "commit":  "328ed75b23aa4a0b02b2fbee0d36a4d8f2e50019"
 }
