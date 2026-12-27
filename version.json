@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
-  "name": "TileTopia v1.4.0 - Online Multiplayer, Hesaplar, 24sa Mod, 12 Biyom & 4 Yeni Oyun Modu",
-  "releaseNotes": "6 haneli oda koduyla Online Multiplayer (40×40 haritalar için Gzip sıkıştırma, 24/48 saatlik asenkron tur modu ve Aktif Maçlarım listesi) eklendi. Kalıcı oyuncu hesapları (e-posta/misafir girişi, özel isim) ve oyun içi Öneriler panosu geldi. 12 kabileye özgü biyomlar (özel zemin renkleri, 9 ağaç stili, volkanik ve karlı dağlar) eklendi. 4 yeni oyun modu derinleştirildi: Düşen Bloklar (5. turdan sonra düşen kareler, geri itme, arena daralması ve bonuslar), Görev Yarışı (12 gizli görev), Macera ve Co-Op Macera (duvar labirenti, anahtar/kilitli kapı, 3 tuzak türü, şifa sunağı, Zombi Lordu bossu ve takım arkadaşını iyileştirme). Yeni 29 parçalı 3B Zombi Lordu modeli, kalıcı Zombi Lordu rozeti ve tur çizelgesinde 12. tur '?' işareti eklendi. Sis içindeki düşmanlara saldırı engeli, saldırı önizlemesinin kaldırılması, birim için Sırasını Geç butonu, yol bağlantısı gerektiren ticaret kervanları ve vahşi hayvanlara özel saldırı/ölüm sesleri eklendi.",
+  "version": "1.4.1",
+  "name": "TileTopia v1.4.1 - Keşif Modlarına Çoklu Biyom, Biyom Duvarları & Keşif Ödülleri",
+  "releaseNotes": "Macera ve Co-Op MultiAdventure keşif modları artık harita boyutuna göre 4 ila 10 farklı biyom bölgesiyle üretiliyor (14×14: 4, 18×18: 5, 22×22: 6, 26×26: 7, 32×32: 8, 40×40: 10 biyom). 12 biyoma özgü labirent duvar ve siper renkleri (Volkanik Kül kor parıltılı duvarlar), biyoma uygun manzara dağ/su kareleri, biyom eğilimli tuzaklar ve muhafızlar eklendi. Her yeni biyomu ilk kez keşfettiğinde +3 Yıldız ve +50 Puan ödülü verilir, üstteki rozette ilerleme (X/Y) gösterilir ve tüm hedefler (anahtar, şifa çeşmeleri, sunak) BFS erişilebilirlik doğrulamasıyla güvenceye alınır. Kare ve yapı bilgi çekmecesinde biyom adı, Kadim Hazine Sunağı, Kilitli Kapı ve Şifa Çeşmesi açıklamaları gösterilir.",
   "publishedAt": "2026-12-27",
-  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.0/TileTopia.apk",
+  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.1/TileTopia.apk",
   "exeUrl": ""
 }
