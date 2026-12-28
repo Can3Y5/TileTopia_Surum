@@ -1,9 +1,9 @@
 {
-    "version":  "1.4.5",
-    "name":  "TileTopia v1.4.5 - MultiAdventure Asker Seçimi, Düşman Modelleri \u0026 Sesleri, Yeni Menüler",
-    "releaseNotes":  "TileTopia v1.4.5 Güncelleme Notları (Sadece Android APK)\n\n- MultiAdventure Askerini Seç (Draft): Kişi sayısına göre bütçe ve maks asker sınırı içinde ◀ ▶ oklarıyla ordunu kur; kalan yıldızlar başlangıç parana eklenir, canlı HAZIR ve X / Y oyuncu sayacıyla maç otomatik başlar (Firebase kurallarıyla tam senkron).\n- Kendi Asker Halkası: Kendi birliklerinin altında zemine sabit camgöbeği halka (takım arkadaşı ve düşmanlardan anında ayırt etme, aksiyon durumuna göre parlaklık).\n- Yeni 3B Düşman Modelleri \u0026 Özel Sesler: 9 düşman ailesi için geliştirilmiş 3B modeller + tüm yeni düşmanlar ve Zindan Tüccarı için özel hareket, saldırı, hasar ve ölüm ses efektleri.\n- Gizli Zindan Silueti \u0026 Akıcı Kamera: Zindan şekli keşfedilene kadar tamamen sis altında gizli (dış uçurumlar keşifle açılır) ve mobilde 1:1 akıcı kamera kaydırma.\n- Yenilenen Menüler \u0026 Sıradaki Birim Düzeltmesi: Kompakt Oyun Ayarları ve önce Aktif Maçlarım açılan yeni Çevrimiçi ekranı; MultiAdventure Sıradaki Birim (Next Unit) hatası giderildi.",
+    "version":  "1.4.6",
+    "name":  "TileTopia v1.4.6 - Canlı Çevrimiçi Hareket İzleme \u0026 Akıcı Çoklu Dokunmatik Kamera",
+    "releaseNotes":  "TileTopia v1.4.6 Güncelleme Notları (Sadece Android APK)\n\n- Canlı Çevrimiçi Hareket \u0026 Savaş İzleme: Sıradaki oyuncu hareket ettiğinde, saldırdığında veya aksiyon aldığında diğer oyuncular 3B sahne yenilenmeden yürüyen birimi, hasar/ölüm efektlerini, sesleri ve açılan sisi anlık olarak izler (PvP\u0027de sis güvenliği korunur).\n- Akıcı Çoklu Dokunmatik Kamera: Telefonda 2 parmakla yakınlaştırdıktan sonra 1 parmağı bırakınca oluşan kamera ışınlanması düzeltildi; yanlışlıkla tıklama tetiklenmesi engellendi.",
     "publishedAt":  "2026-12-28",
-    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.5/TileTopia.apk",
+    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.6/TileTopia.apk",
     "exeUrl":  "",
-    "commit":  "435a599d74cd6fe47d2dd90898a37f28d34fb786"
+    "commit":  "3356b14a1a42a228d4398490f4b9f74b19e9d1de"
 }
