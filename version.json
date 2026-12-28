@@ -1,9 +1,9 @@
 {
-    "version":  "1.4.6",
-    "name":  "TileTopia v1.4.6 - Canlı Çevrimiçi Hareket İzleme \u0026 Akıcı Çoklu Dokunmatik Kamera",
-    "releaseNotes":  "TileTopia v1.4.6 Güncelleme Notları (Sadece Android APK)\n\n- Canlı Çevrimiçi Hareket \u0026 Savaş İzleme: Sıradaki oyuncu hareket ettiğinde, saldırdığında veya aksiyon aldığında diğer oyuncular 3B sahne yenilenmeden yürüyen birimi, hasar/ölüm efektlerini, sesleri ve açılan sisi anlık olarak izler (PvP\u0027de sis güvenliği korunur).\n- Akıcı Çoklu Dokunmatik Kamera: Telefonda 2 parmakla yakınlaştırdıktan sonra 1 parmağı bırakınca oluşan kamera ışınlanması düzeltildi; yanlışlıkla tıklama tetiklenmesi engellendi.",
+    "version":  "1.4.7",
+    "name":  "TileTopia v1.4.7 - Sabit Next Unit, Alt Bar Üstü Yarı Saydam Panel \u0026 Bildirim Sınırı",
+    "releaseNotes":  "TileTopia v1.4.7 Güncelleme Notları (Sadece Android APK)\n\n- Sabit Next Unit Butonu: Oynanacak birim kalmasa da yerinde kalır, soluklaşıp sayı rozeti gizlenir (alt bar kaymaz).\n- Alt UI Barı Hep Görünür \u0026 Yarı Saydam Panel: Birim/kare bilgi paneli alt barın hemen üstüne taşındı ve arka planı hafif saydamlaştırıldı.\n- Bildirim Sınırı (Maks 2): Üst üste en fazla 2 bildirim görünür (3. geldiğinde en eski silinir); güncelleme denetlemede aynı bildirim birikmesi ve spam engellendi.",
     "publishedAt":  "2026-12-28",
-    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.6/TileTopia.apk",
+    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.7/TileTopia.apk",
     "exeUrl":  "",
-    "commit":  "3356b14a1a42a228d4398490f4b9f74b19e9d1de"
+    "commit":  "e0148ba84d3980fb8f6f2a2faa1f39801579db00"
 }
