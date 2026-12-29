@@ -1,9 +1,9 @@
 {
-    "version":  "1.4.11",
-    "name":  "TileTopia v1.4.11 - Zindan Mini Haritası, Serbest Asker Seçimi, Takım Diriltme, 4 Arena \u0026 Görsel/UI Cilası",
-    "releaseNotes":  "TileTopia v1.4.11 Güncelleme Notları (Sadece Android APK)\n\n- Zindan Mini Haritası \u0026 Hızlı Odak: Macera ve MultiAdventure modlarında açılır-kapanır mini harita ve Tüccar / Şifa Sunağı / Kapı / Boss / Hazine Sunağı hızlı odak butonları.\n- Serbest Bütçeli Asker Seçimi (Adventure \u0026 MultiAdventure): Oda sahibinin asker sayısı belirleme ekranı kaldırıldı; oyuncu sayısına göre bütçe ve maks limit dahilinde (1–2 kişi: 12⭐/4, 3–4 kişi: 10⭐/2, 5+ kişi: 9⭐/1) serbest asker seçimi hem tekli Adventure hem MultiAdventure modunda aktif (kalan yıldızlar kasaya eklenir).\n- Takım Arkadaşı Diriltme: MultiAdventure\u0027da elenen takım arkadaşını Şifa Sunağı veya sakin Tüccar yanında ⭐6 ile dirilt.\n- Düşen Bloklar 4 Arena Şablonu: Klasik Kare, Boşluklu Halka, İkiz Köprüler ve Barut Deposu arena çeşitleri.\n- Dinamik Atmosfer Müziği \u0026 60×60 3B Performans: Normal/Gerilim/Boss müzik geçişleri, büyük haritalarda optimize piksel oranı, gölge ayarı ve dekor önbelleği.\n- Plumara Başlığı \u0026 Doğal Taş Çatlakları: Plumara güneş başlığı açısı/boyutu düzeltildi; duvar, zemin ve kırık duvarlardaki düz çubuklar dallanan low-poly taş çatlaklarıyla yenilendi.\n- Tam Türkçe Arayüz \u0026 Mobil UI Cilası: HUD, alt bar, Teknoloji Ağacı ve Kabile Seçici tamamen Türkçeleştirildi; Teknoloji Ağacı \u003c butonu çakışması, 💤 +4 kontrastı, gizli menü erişilebilirliği ve HTML meta uyarısı düzeltildi.",
+    "version":  "1.4.12",
+    "name":  "TileTopia v1.4.12 - Kalıcı Sırasını Geç, Mobil Z-Fighting / Bulut Çizgisi \u0026 Zehirli Sis Senkronizasyon Düzeltmeleri",
+    "releaseNotes":  "TileTopia v1.4.12 Güncelleme Notları (Sadece Android APK)\n\n- Kalıcı Sırasını Geç: Geçilen birlikler sonraki turlarda, kayıtlarda ve çevrimiçi oyunda Sıradaki listesine tekrar gelmez; Geri Al kaldırıldı, istendiğinde birime elle tıklayarak doğrudan oynanabilir.\n- Mobil Bulut \u0026 Kare Titremesi (Z-Fighting) Düzeltmesi: Bulut tabanları örtüşmesiz ve sabit yüksekliğe alındı, özel oda çerçeveleri tek parça içi boş geometriye geçirildi, kamera derinlik hassasiyeti ve polygonOffset iyileştirildi.\n- Çevrimiçi Zehirli Sis \u0026 Kol Senkronizasyonu: Canlı senkronizasyon geri-yankı yarış durumu, kol halkası güncellemesi ve önbellek materyal koruması giderildi; kol çekilince takım arkadaşlarında sis anında kapanır ve bildirim gösterilir.",
     "publishedAt":  "2026-12-29",
-    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.11/TileTopia.apk",
+    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.12/TileTopia.apk",
     "exeUrl":  "",
-    "commit":  "4faa72fc6308d525b40fa8d4ee39f9fd52f8c2d9"
+    "commit":  "5a043a051369fe9bc8dd831a2b6d92a294d68da4"
 }
