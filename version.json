@@ -1,9 +1,9 @@
 {
-    "version":  "1.4.12",
-    "name":  "TileTopia v1.4.12 - Kalıcı Sırasını Geç, Mobil Z-Fighting / Bulut Çizgisi \u0026 Zehirli Sis Senkronizasyon Düzeltmeleri",
-    "releaseNotes":  "TileTopia v1.4.12 Güncelleme Notları (Sadece Android APK)\n\n- Kalıcı Sırasını Geç: Geçilen birlikler sonraki turlarda, kayıtlarda ve çevrimiçi oyunda Sıradaki listesine tekrar gelmez; Geri Al kaldırıldı, istendiğinde birime elle tıklayarak doğrudan oynanabilir.\n- Mobil Bulut \u0026 Kare Titremesi (Z-Fighting) Düzeltmesi: Bulut tabanları örtüşmesiz ve sabit yüksekliğe alındı, özel oda çerçeveleri tek parça içi boş geometriye geçirildi, kamera derinlik hassasiyeti ve polygonOffset iyileştirildi.\n- Çevrimiçi Zehirli Sis \u0026 Kol Senkronizasyonu: Canlı senkronizasyon geri-yankı yarış durumu, kol halkası güncellemesi ve önbellek materyal koruması giderildi; kol çekilince takım arkadaşlarında sis anında kapanır ve bildirim gösterilir.",
-    "publishedAt":  "2026-12-29",
-    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.12/TileTopia.apk",
+    "version":  "1.4.13",
+    "name":  "TileTopia v1.4.13 - Yeni Aurora Çok Oyunculu Menüsü, Duvar Sürüngeni, Mühürlü Kapılar \u0026 Zindan İyileştirmeleri",
+    "releaseNotes":  "TileTopia v1.4.13 Güncelleme Notları (Sadece Android APK)\n\n- Yeni Tam Ekran -ÇOK OYUNCULU- Menüsü: Yıldızlı Aurora \u0026 Kale Adası teması, Devam Eden / Bitenler filtreleri, Senin Turun / Onların Turu gruplu maç kartları, 4 dairesel alt eylem butonu ve yumuşak kayma/sıralı kart animasyonları.\n- Yeni Düşman — Duvar Sürüngeni: Zindan duvarı kılığında sessizce seni takip eder; fark edilene kadar ayakları ve canı görünmez, tıklayıp fark ettiğinde veya yanına gelip pusu kurduğunda kaya bacakları ve canıyla ortaya çıkar.\n- Gerçek Mühürlü Kilitli Kapılar: Boss Arena kapısı ve kollu demir kapılar artık yanından/çaprazından geçilemeyecek şekilde iki yanı duvarlı geçitlere yerleştiriliyor.\n- Duvar Arkası Kare Tıklama: Yüksek zindan duvarlarının arkasındaki yürünebilir karelere artık doğrudan tıklanabiliyor (bomba/mancınık hedeflerinde duvar seçimi korunur).\n- Zindan Sandıkları \u0026 Arayüz Cilası: Sağ üstteki Harita butonu çakışması giderildi; zindan sandıkları artık yalnızca Yıldız, Can ve Anahtar verir; 💤 Dinlen ve 💚 İyileştir buton metinleri netleştirildi.",
+    "publishedAt":  "2026-12-30",
+    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.13/TileTopia.apk",
     "exeUrl":  "",
-    "commit":  "5a043a051369fe9bc8dd831a2b6d92a294d68da4"
+    "commit":  "d8c7eb3ed6e46e57b7d555c938e2b5aec12fd535"
 }
