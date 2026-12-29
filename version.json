@@ -1,9 +1,9 @@
 {
-    "version":  "1.4.13",
-    "name":  "TileTopia v1.4.13 - Yeni Aurora Çok Oyunculu Menüsü, Duvar Sürüngeni, Mühürlü Kapılar \u0026 Zindan İyileştirmeleri",
-    "releaseNotes":  "TileTopia v1.4.13 Güncelleme Notları (Sadece Android APK)\n\n- Yeni Tam Ekran -ÇOK OYUNCULU- Menüsü: Yıldızlı Aurora \u0026 Kale Adası teması, Devam Eden / Bitenler filtreleri, Senin Turun / Onların Turu gruplu maç kartları, 4 dairesel alt eylem butonu ve yumuşak kayma/sıralı kart animasyonları.\n- Yeni Düşman — Duvar Sürüngeni: Zindan duvarı kılığında sessizce seni takip eder; fark edilene kadar ayakları ve canı görünmez, tıklayıp fark ettiğinde veya yanına gelip pusu kurduğunda kaya bacakları ve canıyla ortaya çıkar.\n- Gerçek Mühürlü Kilitli Kapılar: Boss Arena kapısı ve kollu demir kapılar artık yanından/çaprazından geçilemeyecek şekilde iki yanı duvarlı geçitlere yerleştiriliyor.\n- Duvar Arkası Kare Tıklama: Yüksek zindan duvarlarının arkasındaki yürünebilir karelere artık doğrudan tıklanabiliyor (bomba/mancınık hedeflerinde duvar seçimi korunur).\n- Zindan Sandıkları \u0026 Arayüz Cilası: Sağ üstteki Harita butonu çakışması giderildi; zindan sandıkları artık yalnızca Yıldız, Can ve Anahtar verir; 💤 Dinlen ve 💚 İyileştir buton metinleri netleştirildi.",
+    "version":  "1.4.14",
+    "name":  "TileTopia v1.4.14 - Yeni Oyuncu Profili, Unvanlar, Arkadaş Listesi, Canlı Oda Davetleri \u0026 Aurora Menü Yenilemesi",
+    "releaseNotes":  "TileTopia v1.4.14 Güncelleme Notları (Sadece Android APK)\n\n- Tam Ekran -OYUNCU PROFİLİ-: Yıldızlı Aurora teması, kabile amblemi, inline düzenleme paneli, noktalı istatistikler (Oynanan Oyun, Galibiyet, Zindan Zaferi, En Yüksek Puan, Sürüm, kopyalanabilir Oyuncu Kodu), sıra uyarıları anahtarı ve Çok Oyunculu SSS.\n- 10 Seçilebilir TileTopia Unvanı: Başlangıç ve başarımla açılan unvanlar (Ada Gezgini\u0027nden TileTopia Efsanesi\u0027ne), profil rozeti ve arkadaş kartlarında görünüm.\n- Arkadaş Listesi \u0026 Canlı Oda Davetleri: 8 haneli kodla arkadaş ekleme, -ÇOK OYUNCULU- alt çubuğunda 👥 Arkadaşlar kısayolu, ana ekranda 📨 Gelen Davetler ve lobi içinde tek dokunuşla arkadaş davet etme.\n- Yeni -OYUN MODU- \u0026 -KABİLENİ SEÇ- Ekranları: Özel 6 low-poly SVG ikonlu 2 bölümlü mod ekranı, yenilenen 4×3 kabile seçimi, tıklanabilir mod rozeti ve sade kimlik çubuğu.\n- Menü Tutarlılığı \u0026 İyileştirmeler: Aurora gece-camı modallar, çevrimiçinde Çılgın zorluk, kalıcı ses ayarı, Ana Menü\u0027de gizlenen gereksiz buton, MultiAdventure müttefik destek botları ve güncel Rehber.",
     "publishedAt":  "2026-12-30",
-    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.13/TileTopia.apk",
+    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.14/TileTopia.apk",
     "exeUrl":  "",
-    "commit":  "d8c7eb3ed6e46e57b7d555c938e2b5aec12fd535"
+    "commit":  "0711a99ce3a75e9cd3768a24e354d9f689a9a2c8"
 }
