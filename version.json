@@ -1,9 +1,9 @@
 {
-    "version":  "1.4.8",
-    "name":  "TileTopia v1.4.8 - Yakın Dövüşte İlerleme, + Bombalar, Kanca Animasyonu, Düşen Bloklar \u0026 Geniş Co-Op",
-    "releaseNotes":  "TileTopia v1.4.8 Güncelleme Notları (Sadece Android APK)\n\n- Yakın Dövüşte İlerleme: Yakın dövüş birimleri öldürdüğü düşmanın karesine ilerleyip sisi açar; Şövalye zincir saldırısına yeni kareden devam eder.\n- Seçilebilir + Şekilli Duvar Bombası: İstediğin bitişik kareye bırak, 1 tur sonra + şeklinde patlasın ve duvarları 3B parçalanma animasyonuyla yıksın.\n- Kancalı Gardiyan Animasyonu: 3B metal kanca ve zincir fırlatıp hedef birimi kendine doğru çekme animasyonu.\n- Düşen Bloklar Yenilendi: Tüm asker türleri 10 HP, her vuruş/itme 1 hasar, yalnızca tur başındaki konumlar çöker (3B blok düşme animasyonu), 5 turda bir rastgele bomba, barut varili ve görünmez tuzak düşer.\n- Geniş MultiAdventure: 5×5 başlangıç odası, çift çıkış, 2 kare genişliğinde koridorlar ve müttefik birimlerin içinden geçebilme.\n- Menü İyileştirmeleri: Ayarlarda \u0027Ana Menü\u0027, yenilgi ekranında \u0027Ana Menüye Dön\u0027 buton güncellemeleri.",
-    "publishedAt":  "2026-12-28",
-    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.8/TileTopia.apk",
+    "version":  "1.4.9",
+    "name":  "TileTopia v1.4.9 - Moda Özel Birimler, Temiz Arayüz, Kare Tıklama \u0026 Hata Düzeltmeleri",
+    "releaseNotes":  "TileTopia v1.4.9 Güncelleme Notları (Sadece Android APK)\n\n- Moda Özel Birim Yetenekleri: Düşen Bloklar ve Macera/MultiAdventure modlarına özel asker pasifleri ve yetenekleri eklendi (Klasik mod kuralları korundu).\n- Temiz Üst Göstergeler: Birimlerde can çubuğu yerine sade can sayısı, şehir/köylerde siyah kutusuz ve kendi karesi üzerinde sade isim gösterimi.\n- Gerçek Kare Bazlı Tıklama: Büyük düşman modellerinin arkasındaki karelere sorunsuz tıklanabilmesi için seçim doğrudan kare tabanına alındı.\n- Klasik Mod Zafer Düzeltmesi: Son rakip yenildiğinde veya son şehir fethedildiğinde oyunun kilitlenip bitmemesi hatası giderildi.\n- Tam Kararan Sisler: Macera ve MultiAdventure modlarında karartma sırasında sisler ve uzak kareler tamamen zifiri karanlığa bürünür.\n- Düşen Bloklar Bomba Gecikmesi: Arenaya düşen bombalar düştükten hemen sonra değil, 1 tur sonra patlar.",
+    "publishedAt":  "2026-12-29",
+    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.9/TileTopia.apk",
     "exeUrl":  "",
-    "commit":  "03211190dc11ca223071ff0ce596cc52f00b07de"
+    "commit":  "da5403be611e1c07b8df47033fcdc7dd421b1384"
 }
