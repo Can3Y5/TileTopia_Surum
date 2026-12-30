@@ -1,9 +1,9 @@
 {
-    "version":  "1.4.16",
-    "name":  "TileTopia v1.4.16 - Düşman Hasar Önizleme, Ölüm Animasyonu, 1 Kare Karartma \u0026 Akıcı Aurora Alt Menüler",
-    "releaseNotes":  "TileTopia v1.4.16 Güncelleme Notları (Sadece Android APK)\n\n- Düşman Hasar Önizleme: Düşman birimi seçip kendi veya dost birimine tıklayarak/basılı tutarak düşmanın vuracağı hasarı (-X, öldürücüde -X 💀) ve karşı saldırı hasarını (-Y) görebilirsin; ikinci tıklamada birim seçilir.\n- Ölüm Animasyonu Sonrası Oyun Bitti: Son karakter öldüğünde öldüren hamlenin, tuzağın veya blok çökme/düşme animasyonunun tamamı oynatılır; Oyun Bitti penceresi animasyon bittikten sonra açılır.\n- Kancalı Gardiyan Sis Açma \u0026 1 Kare Karartma: Kancalı Gardiyan birim çektiğinde geçtiği ve indiği karelerin sisi açılır. Karartma sırasında tüm birimler için görüş ve sis açma mesafesi kesin olarak 1 kareye indirildi.\n- Tek Tip Açık Aurora Alt Menüler \u0026 Sağ Üst Hesap Butonu: Oda Kur / Odaya Katıl, Lobi, Arkadaşlar, Unvanlar, SSS ve Giriş/Kayıt ekranları tek üst ‹ geri butonu, dinamik başlık ve beyaz hap sekme şeridiyle birleştirildi; hesap butonu ana menü sağ üst köşesine taşındı.\n- Pull-to-Refresh \u0026 Menü Akıcılığı: Yenileme bandı sıfır yeniden yerleşimli yüzen katmana alındı, touchmove rAF ile sınırlandı, gereksiz blur ve arka plan SVG/WebGL çizim yükleri kaldırıldı.",
+    "version":  "1.4.17",
+    "name":  "TileTopia v1.4.17 - Çevrimiçi Oturum Düzeltmesi, Tüm Tuzak Animasyonları, Köprü \u0026 Geri Tuşu",
+    "releaseNotes":  "TileTopia v1.4.17 Güncelleme Notları (Sadece Android APK)\n\n- Çevrimiçi Oturum \u0026 Yeniden Giriş Düzeltmesi: Firebase yerel oturumu yüklenmeden yeni anonim UID oluşturulması engellendi; kendi başlattığın odalarda \u0027Bu oda zaten başlamış\u0027 hatası çözüldü.\n- Tüm Tuzaklara 3B Animasyon \u0026 Özel Ses: Mıknatıs, Ok Atan, Dikenli, Donma, Patlayıcı, Yıldırım, Ateş Püskürten, Yanan Yağ ve Yönlü Çekim tuzaklarına özel 3B efektler ve WebAudio sesleri eklendi.\n- Köprü Tur Sonu \u0026 Tıklama Düzeltmesi: Köprüdeki birimlerin tur sonunda karaya geri atılması engellendi ve ahşap köprü tabanı doğrudan tıklama hedeflerine eklendi.\n- Görünmez Düşman Düzeltmesi: Düşmanların sütun, ateş tuzağı, sandık, sunak ve benzeri 3B nesnelerin içine yürümesi engellendi; dağ ve duvar üzerindeki birim yükseklikleri düzeltildi.\n- Tüm Menülerde Android Geri Tuşu: Oyun Modu, Kabile Seçimi, Çok Oyunculu, Profil, alt görünümler, düzenleme paneli ve tüm modallar için eksiksiz geri dönüş yığını ve Escape desteği eklendi.",
     "publishedAt":  "2026-12-30",
-    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.16/TileTopia.apk",
+    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.17/TileTopia.apk",
     "exeUrl":  "",
-    "commit":  "99cc1691283c408216c6fb57f1d5edd84c33c6f0"
+    "commit":  "2c535ee21639c375313718e8fd76d6a21a811d2b"
 }
