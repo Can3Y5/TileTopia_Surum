@@ -1,9 +1,9 @@
 {
-    "version":  "1.4.14",
-    "name":  "TileTopia v1.4.14 - Yeni Oyuncu Profili, Unvanlar, Arkadaş Listesi, Canlı Oda Davetleri \u0026 Aurora Menü Yenilemesi",
-    "releaseNotes":  "TileTopia v1.4.14 Güncelleme Notları (Sadece Android APK)\n\n- Tam Ekran -OYUNCU PROFİLİ-: Yıldızlı Aurora teması, kabile amblemi, inline düzenleme paneli, noktalı istatistikler (Oynanan Oyun, Galibiyet, Zindan Zaferi, En Yüksek Puan, Sürüm, kopyalanabilir Oyuncu Kodu), sıra uyarıları anahtarı ve Çok Oyunculu SSS.\n- 10 Seçilebilir TileTopia Unvanı: Başlangıç ve başarımla açılan unvanlar (Ada Gezgini\u0027nden TileTopia Efsanesi\u0027ne), profil rozeti ve arkadaş kartlarında görünüm.\n- Arkadaş Listesi \u0026 Canlı Oda Davetleri: 8 haneli kodla arkadaş ekleme, -ÇOK OYUNCULU- alt çubuğunda 👥 Arkadaşlar kısayolu, ana ekranda 📨 Gelen Davetler ve lobi içinde tek dokunuşla arkadaş davet etme.\n- Yeni -OYUN MODU- \u0026 -KABİLENİ SEÇ- Ekranları: Özel 6 low-poly SVG ikonlu 2 bölümlü mod ekranı, yenilenen 4×3 kabile seçimi, tıklanabilir mod rozeti ve sade kimlik çubuğu.\n- Menü Tutarlılığı \u0026 İyileştirmeler: Aurora gece-camı modallar, çevrimiçinde Çılgın zorluk, kalıcı ses ayarı, Ana Menü\u0027de gizlenen gereksiz buton, MultiAdventure müttefik destek botları ve güncel Rehber.",
+    "version":  "1.4.15",
+    "name":  "TileTopia v1.4.15 - Basılı Tutarak Hasar Önizleme, Anlık Dokunma Tepkileri, Pull-to-Refresh \u0026 Canlı Aurora Menüler",
+    "releaseNotes":  "TileTopia v1.4.15 Güncelleme Notları (Sadece Android APK)\n\n- Basılı Tutarak Hasar Önizleme: Düşmana saldırmadan önce basılı tutunca mevcut can sayısından farklı konum ve kırmızı/beyaz renkte vereceğin hasar (-X, öldürücüde -X 💀) ile karşı saldırı hasarı gösterilir; bırakınca saldırmaz.\n- Anlık Dokunma Tepkileri \u0026 Mavi Vurgu Düzeltmesi: Android WebView mavi dokunma kutusu tamamen kaldırıldı; tüm buton ve kartlarda 0. karede beyaz inversiyon, yaylı tepki ve maç kartlarında parlak gökyüzü mavisi seçim vurgusu eklendi.\n- Aşağı Çekerek Yenileme \u0026 Canlı Rozet: -ÇOK OYUNCULU- listesinde Pull-to-Refresh (Yenilemek için bırak.. → Yeniden yükleniyor.. → Tüm oyunlar güncel) ve Ana Menü 🌐 ÇEVRİMİÇİ OYNA üzerinde canlı bildirim rozeti eklendi.\n- Canlı Aurora Menüler: Zengin twilight-sapphire → aurora-teal gökyüzü, renkli cam mod kartları, akan aurora kuşakları, göz kırpan yıldızlar, titreşen kale pencereleri ve yüzen SVG ikonlar.",
     "publishedAt":  "2026-12-30",
-    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.14/TileTopia.apk",
+    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.15/TileTopia.apk",
     "exeUrl":  "",
-    "commit":  "0711a99ce3a75e9cd3768a24e354d9f689a9a2c8"
+    "commit":  "09b43ff86432a503d6b5e34917788fff13767f8c"
 }
