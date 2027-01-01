@@ -1,9 +1,9 @@
 {
-    "version":  "1.4.21",
-    "name":  "TileTopia v1.4.21 - Kanca Lordu, Kristal Mağara, Ortam Atmosferi, Sal/Savaş Gemisi \u0026 InstancedMesh",
-    "releaseNotes":  "TileTopia v1.4.21 Güncelleme Notları (Sadece Android APK)\n\n- Yeni Boss — Kanca Lordu: 2 fazlı zindan efendisi! Birimleri çift zincir kancayla çeker, 1 tur önceden kırmızı-turuncu uyarı kareleriyle yıkıcı darbe hazırlar; Faz 2\u0027de (%50 HP altı) kızıl aura açar, Kancalı Gardiyan çağırır ve 3×3 alan hasarı vurur.\n- Yeni Ortam — Kristal Mağara: Rastgele zindan ortamı! Birimlerin temel görüşü 1 kareye iner, 3 kare aydınlatan kırılabilir Işık Kristalleri ve derin lacivert loşluk perdesi eklendi.\n- Ortam Atmosferi \u0026 Canlı Dünya: Ortama/mevsime göre uçuşan parçacıklar (kristal tozu, kar, kor, nehir buharı, yaprak), canlı su dalgalanması ve kıyı köpüğü, zindan duvar meşaleleri/kristal damarları, mevsimsel ışık sıcaklığı ve zemin mikro-detayları.\n- Denizcilik \u0026 Gümrük Binası: Kademe 1 kütük Sal, yan toplu ve 2 kare top güllesi atan Kademe 2 Savaş Gemisi ile Gümrük Binası (komşu liman başına +2⭐/tur) eklendi.\n- İki Yönlü Arkadaşlık \u0026 Bulut Avatar: Gelen/giden arkadaşlık isteği kabul/red/iptal akışı ile avatar arka plan ve çerçeve senkronu eklendi.\n- InstancedMesh Performans: Taban zemin, sis bulutları, ada uçurumları ve sınır çitleri tekil çizim çağrılarına indirildi (~1.750 nesne → 10 çizim çağrısı).",
-    "publishedAt":  "2027-01-01",
-    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.21/TileTopia.apk",
+    "version":  "1.4.22",
+    "name":  "TileTopia v1.4.22 - Cozy Diorama Görselliği, Normal/Roughness PBR Dokuları, Jöle Su \u0026 Yenilenen Tuzaklar",
+    "releaseNotes":  "TileTopia v1.4.22 Güncelleme Notları (Sadece Android APK)\n\n- Cozy Diorama Klasik Stil: Taşan çim kapak, sıcak çizgili toprak gövde ve kanyon uçurumları, terakota taş yollar ve güneşli aydınlatma.\n- Zindan Atmosferi Yenilemesi: Birleşik yontma taş duvarlar, duvar-zemin temas gölgesi (AO), meşale ışık havuzları ve oda bazlı zemin tonlaması (Boss Arenası obsidyen-kızıl, Tüccar/Hazine sıcak altın).\n- PBR Normal \u0026 Roughness Dokuları: 14 prosedürel doku paketi Sobel RGB normalMap + roughnessMap yapısına geçirildi; saten fırçalanmış dövme metal dokusu yenilendi.\n- Ateş Tuzağı Yenilemesi: Çok katmanlı canlı kızıl/turuncu/sarı alevler, yükselen kıvılcımlar, zemin ışık havuzu ve güçlendirilmiş ateş patlaması efekti.\n- Şeffaf Jöle Su \u0026 Deniz Tabanı: Kesintisiz mavi-turkuaz yarı saydam jöle su bloğu, kostik parıltılar, yumuşak organik deniz tabanı (seabedInst) ve üstte kıyı köpüğü.\n- Yenilenen Tuzaklar: Diken Tuzağı (taş çerçeve, gümüş dikenler, kızıl uçlar), Yay Plakası (çift bronz yay, turkuaz ped, gömülü ^ ok) ve köşeli dönen Girdap/Hava Emiş Tuzağı.",
+    "publishedAt":  "2027-01-02",
+    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.22/TileTopia.apk",
     "exeUrl":  "",
-    "commit":  "90f2e6b5a5ffc5c49f2f31b3380f66367b9282c3"
+    "commit":  "eb515ce3e25aa0094b3ec4a483bcce9bb3b811ee"
 }
