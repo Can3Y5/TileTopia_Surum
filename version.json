@@ -1,8 +1,8 @@
 {
-  "version": "1.4.29",
-  "name": "TileTopia v1.4.29 - Yeni Bosslar, Duvar Tırmanan Yılanlar & Düşen Bloklar Olayları",
-  "releaseNotes": "Patlamamış bomba tuzakları artık tüm modlarda patlamadan önce yerde net görünüyor. Bosslar zorluk ve Co-Op sayısına göre güçlendi (%60 direnç tabanı, %30 menzilli zırh, Faz 2 yenilenme & muhafızlar). İki yeni boss eklendi: Dev Kırkayak (5 segmentli zehir boss'u) ve Kadim Zindan Yılanı (8 karelik duvar tırmanan boss) + Duvar Yılanı (4 kare). Yılanlar duvarların dışından kıvrılıp akıcı sürünür; tüm bosslara özel 3B saldırı/Faz 2 animasyonları ve sinematik giriş bandı eklendi. Düşen Bloklar moduna 4 turda bir Buz Dalgası, Merkez İtişi/Çekimi ve Yıldırım Fırtınası olayları eklendi.",
+  "version": "1.4.30",
+  "name": "TileTopia v1.4.30 - 12 Kabile 3B Yenilemesi, Zihin Bükücü, Casus & Yeni Animasyonlar",
+  "releaseNotes": "12 kabilenin tamamı 3B olarak yenilendi ve cilalandı: 5 eksik kabile şehri (Korali, Sylvan, Samarra, Sunjata, Zenyra), 12 benzersiz binek (deve, kar kurdu, geyik, zebra, mercan kaplumbağası, Quetzal kuşu, yak vb.), bacak/kol/kıyafet detayları, kabileye özel mancınık mühimmatları, savaş gemileri, sallar ve kervanlar. Kabile Seçim ekranına tıklanabilir 3B dönen vitrin eklendi. İki yeni birim sistemi eklendi: Felsefe ile açılan Zihin Bükücü (alan +4 Can iyileştirme, boss/mini-boss bağışıklı zihin bükme, Macera Draft desteği, özel 3B ışın ve ses) ve Diplomasi ile açılan gizli Pelerinli Casus (şehre sızıp 3 sürpriz saldırılı Hançerçi çıkarma + yıldız çalma). Her kabileye özel Seviye 5 Süper Dev (12 eşsiz isim ve 3B zırh/silah) ve 4 yeni 3B animasyon paketi (fetih konfetisi, kapı/kule/yılan kopma, gökyüzü yıldırımı/girdap/buz dalgası, sürekli süzülen eşyalar ve cızırdayan bombalar) eklendi.",
   "publishedAt": "2027-01-02",
-  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.29/TileTopia.apk",
+  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.30/TileTopia.apk",
   "exeUrl": ""
 }
