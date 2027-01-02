@@ -1,8 +1,8 @@
 {
-  "version": "1.4.25",
-  "name": "TileTopia v1.4.25 - Sol Üst Sürüm Kontrol Hapı & Koyu Tema Güncelleme Arayüzü",
-  "releaseNotes": "Ana menünün sol üstüne, hesap butonunun karşısına canlı sürüm kontrol ve güncelleme hapı eklendi (kontrol ediliyor, güncel, güncelleme var • indir, indirme yüzdesi çubuğu, kuruluyor, hazır ve hata durumlarıyla). Alttaki kart yalnızca sürüm ve yenilik notlarını gösterecek şekilde sadeleştirildi. Güncelleme ve Güncelleme Geçmişi pencerelerindeki butonlar koyu aurora temasına uyarlandı.",
+  "version": "1.4.26",
+  "name": "TileTopia v1.4.26 - Testere Tuzağı, 3B Asker Seçimi, Birim Anahtarları & Zindan Yenilikleri",
+  "releaseNotes": "Zamanlı Hazine Kapısı açıldığında artık kapıda parlak altın ışık sütunu yanar; üstteki 🔥 rozeti ve mini harita butonu tıklanınca kapıya odaklar. Anahtarlar artık toplayan birimin kafasının üstünde görünür (2+ ise 2x), kapıları yalnızca o birim açabilir ve ölürse anahtar yere düşer. Mıknatıs tuzağı artık bombaları da çeker ve büyük taşların yönünü büker. Sıradakini Geç yalnızca o tur için geçerli olacak şekilde düzeltildi. Zindanlara raylı, dönen çelik Testere Tuzağı eklendi. Donmuş kaygan zeminler organik şekilli (L/T/leke) kümelere dönüştürüldü. Asker seçim ekranı 3B dönen gerçek birim önizlemesi, rol etiketi ve özellik çubuklarıyla yenilendi. Son yükseltmesini (atkBonus >= 2) alan birimler baktığı yöne +1 ekstra adım hakkı kazanır. Ana menüde sağ üstteki tekrarlayan güncelleme bildirimi kaldırıldı.",
   "publishedAt": "2027-01-02",
-  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.25/TileTopia.apk",
+  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.26/TileTopia.apk",
   "exeUrl": ""
 }
