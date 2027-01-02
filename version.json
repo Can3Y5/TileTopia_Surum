@@ -1,9 +1,8 @@
 {
-    "version":  "1.4.22",
-    "name":  "TileTopia v1.4.22 - Cozy Diorama Görselliği, Normal/Roughness PBR Dokuları, Jöle Su \u0026 Yenilenen Tuzaklar",
-    "releaseNotes":  "TileTopia v1.4.22 Güncelleme Notları (Sadece Android APK)\n\n- Cozy Diorama Klasik Stil: Taşan çim kapak, sıcak çizgili toprak gövde ve kanyon uçurumları, terakota taş yollar ve güneşli aydınlatma.\n- Zindan Atmosferi Yenilemesi: Birleşik yontma taş duvarlar, duvar-zemin temas gölgesi (AO), meşale ışık havuzları ve oda bazlı zemin tonlaması (Boss Arenası obsidyen-kızıl, Tüccar/Hazine sıcak altın).\n- PBR Normal \u0026 Roughness Dokuları: 14 prosedürel doku paketi Sobel RGB normalMap + roughnessMap yapısına geçirildi; saten fırçalanmış dövme metal dokusu yenilendi.\n- Ateş Tuzağı Yenilemesi: Çok katmanlı canlı kızıl/turuncu/sarı alevler, yükselen kıvılcımlar, zemin ışık havuzu ve güçlendirilmiş ateş patlaması efekti.\n- Şeffaf Jöle Su \u0026 Deniz Tabanı: Kesintisiz mavi-turkuaz yarı saydam jöle su bloğu, kostik parıltılar, yumuşak organik deniz tabanı (seabedInst) ve üstte kıyı köpüğü.\n- Yenilenen Tuzaklar: Diken Tuzağı (taş çerçeve, gümüş dikenler, kızıl uçlar), Yay Plakası (çift bronz yay, turkuaz ped, gömülü ^ ok) ve köşeli dönen Girdap/Hava Emiş Tuzağı.",
-    "publishedAt":  "2027-01-02",
-    "apkUrl":  "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.22/TileTopia.apk",
-    "exeUrl":  "",
-    "commit":  "eb515ce3e25aa0094b3ec4a483bcce9bb3b811ee"
+  "version": "1.4.23",
+  "name": "TileTopia v1.4.23 - Duvar Kesiti, 3B Mod Menüleri, Akıcı Tuzaklar, Buzul Su & Akıllı Kamera",
+  "releaseNotes": "Akıllı duvar kesiti eklendi: askerlerin veya hareket/saldırı karelerinin önündeki duvarlar otomatik alçalarak görünürlük sağlar ve duvar arkasındaki karelere tek dokunuşla tıklanabilir. Ana menüdeki dönen 3B arka plan, en son oynanan moda göre (Klasik, Zindan/Macera, Düşen Bloklar) gerçek PBR dokulu animasyonlu sahneler gösterecek şekilde yenilendi. Büyük taş ve tuzak okları ışınlanmak yerine kesintisiz ilerler; kaya fırlatıcı çevredeki normal duvarlarla bütünleşik görünür. Donmuş su yarı saydam parlak buzul dokusuyla yenilendi. Sıradaki (Tab) butonu artık en yakın boşta olan birimi seçer. Tur sırasında uzaktaki olaylara (7 kareden uzak) kamera odaklanmaz; yakındaki tuzak ve düşmanlar ise kamera tam odaklanmadan hareket etmez. Çöken hazine odası duvarlarının düşeceği karelerde son 1 tur kala siyah yuvarlak gölge uyarısı gösterilir. Can sayısı ve şehir etiketi arka planındaki mat şerit kaldırıldı.",
+  "publishedAt": "2027-01-02",
+  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.23/TileTopia.apk",
+  "exeUrl": ""
 }
