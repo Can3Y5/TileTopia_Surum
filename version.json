@@ -1,8 +1,8 @@
 {
-  "version": "1.4.24",
-  "name": "TileTopia v1.4.24 - Android Uygulama İçi Otomatik Güncelleme",
-  "releaseNotes": "Android için uygulama içi otomatik güncelleme eklendi! Yeni sürüm bulunduğunda 'İndir ve Kur' kartı çıkar; APK uygulama içinde indirilir, yüzde çubuğu gösterilir ve indirme tamamlanınca oyun otomatik kaydedilerek Android kurulum servisiyle kurulur. İzin gerekirse kullanıcı yönlendirilir; hata durumunda 'Tarayıcıda İndir' bağlantısına düşer. Tarayıcı, PWA ve Electron sürümlerinde eski indirme bağlantısı davranışı korunur.",
+  "version": "1.4.25",
+  "name": "TileTopia v1.4.25 - Sol Üst Sürüm Kontrol Hapı & Koyu Tema Güncelleme Arayüzü",
+  "releaseNotes": "Ana menünün sol üstüne, hesap butonunun karşısına canlı sürüm kontrol ve güncelleme hapı eklendi (kontrol ediliyor, güncel, güncelleme var • indir, indirme yüzdesi çubuğu, kuruluyor, hazır ve hata durumlarıyla). Alttaki kart yalnızca sürüm ve yenilik notlarını gösterecek şekilde sadeleştirildi. Güncelleme ve Güncelleme Geçmişi pencerelerindeki butonlar koyu aurora temasına uyarlandı.",
   "publishedAt": "2027-01-02",
-  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.24/TileTopia.apk",
+  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.25/TileTopia.apk",
   "exeUrl": ""
 }
