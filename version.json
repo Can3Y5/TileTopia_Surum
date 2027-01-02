@@ -1,8 +1,8 @@
 {
-  "version": "1.4.28",
-  "name": "TileTopia v1.4.28 - Eğitim Haritası, 3B Durum Efektleri & Düşen Bloklar İyileştirmeleri",
-  "releaseNotes": "Macera ve MultiAdventure modlarında 14x14/18x18 yerine temel tuzakları öğreten 15x15 interaktif Eğitim haritası eklendi. Birimlerde tam boy buz bloklu DONDU, dönen yıldızlı SERSEM ve ağ halkalı AĞDA durum efektleri görünür hale getirildi. Destek kuvvet alma bedeli 11⭐ oldu. Düşen Bloklar moduna darbe anında akıcı itme animasyonu, düşürme/hayatta kalma odaklı bot yapay zekâsı ve düşer düşmez patlamayan 2 turluk fitilli hava bombaları eklendi. Ana menüdeki 3B arka plan titreşimleri giderildi.",
+  "version": "1.4.29",
+  "name": "TileTopia v1.4.29 - Yeni Bosslar, Duvar Tırmanan Yılanlar & Düşen Bloklar Olayları",
+  "releaseNotes": "Patlamamış bomba tuzakları artık tüm modlarda patlamadan önce yerde net görünüyor. Bosslar zorluk ve Co-Op sayısına göre güçlendi (%60 direnç tabanı, %30 menzilli zırh, Faz 2 yenilenme & muhafızlar). İki yeni boss eklendi: Dev Kırkayak (5 segmentli zehir boss'u) ve Kadim Zindan Yılanı (8 karelik duvar tırmanan boss) + Duvar Yılanı (4 kare). Yılanlar duvarların dışından kıvrılıp akıcı sürünür; tüm bosslara özel 3B saldırı/Faz 2 animasyonları ve sinematik giriş bandı eklendi. Düşen Bloklar moduna 4 turda bir Buz Dalgası, Merkez İtişi/Çekimi ve Yıldırım Fırtınası olayları eklendi.",
   "publishedAt": "2027-01-02",
-  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.28/TileTopia.apk",
+  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.29/TileTopia.apk",
   "exeUrl": ""
 }
