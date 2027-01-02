@@ -1,8 +1,8 @@
 {
-  "version": "1.4.23",
-  "name": "TileTopia v1.4.23 - Duvar Kesiti, 3B Mod Menüleri, Akıcı Tuzaklar, Buzul Su & Akıllı Kamera",
-  "releaseNotes": "Akıllı duvar kesiti eklendi: askerlerin veya hareket/saldırı karelerinin önündeki duvarlar otomatik alçalarak görünürlük sağlar ve duvar arkasındaki karelere tek dokunuşla tıklanabilir. Ana menüdeki dönen 3B arka plan, en son oynanan moda göre (Klasik, Zindan/Macera, Düşen Bloklar) gerçek PBR dokulu animasyonlu sahneler gösterecek şekilde yenilendi. Büyük taş ve tuzak okları ışınlanmak yerine kesintisiz ilerler; kaya fırlatıcı çevredeki normal duvarlarla bütünleşik görünür. Donmuş su yarı saydam parlak buzul dokusuyla yenilendi. Sıradaki (Tab) butonu artık en yakın boşta olan birimi seçer. Tur sırasında uzaktaki olaylara (7 kareden uzak) kamera odaklanmaz; yakındaki tuzak ve düşmanlar ise kamera tam odaklanmadan hareket etmez. Çöken hazine odası duvarlarının düşeceği karelerde son 1 tur kala siyah yuvarlak gölge uyarısı gösterilir. Can sayısı ve şehir etiketi arka planındaki mat şerit kaldırıldı.",
+  "version": "1.4.24",
+  "name": "TileTopia v1.4.24 - Android Uygulama İçi Otomatik Güncelleme",
+  "releaseNotes": "Android için uygulama içi otomatik güncelleme eklendi! Yeni sürüm bulunduğunda 'İndir ve Kur' kartı çıkar; APK uygulama içinde indirilir, yüzde çubuğu gösterilir ve indirme tamamlanınca oyun otomatik kaydedilerek Android kurulum servisiyle kurulur. İzin gerekirse kullanıcı yönlendirilir; hata durumunda 'Tarayıcıda İndir' bağlantısına düşer. Tarayıcı, PWA ve Electron sürümlerinde eski indirme bağlantısı davranışı korunur.",
   "publishedAt": "2027-01-02",
-  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.23/TileTopia.apk",
+  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.24/TileTopia.apk",
   "exeUrl": ""
 }
