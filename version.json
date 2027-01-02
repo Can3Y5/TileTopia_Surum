@@ -1,8 +1,8 @@
 {
-  "version": "1.4.27",
-  "name": "TileTopia v1.4.27 - Özel İmzalı Release APK & Sessiz Güncelleme Kontrolü",
-  "releaseNotes": "Android APK artık debug anahtarı yerine özel release anahtarı ve debuggable=false ayarlarıyla imzalanmış Release sürümü olarak üretiliyor (Play Protect yanlış uyarılarını azaltmak için). İlk geçişte eski uygulamayı bir kez silip bu sürümü kurman gerekir. Ayrıca ana menü açıkken kendiliğinden çıkan tam ekran güncelleme penceresi kaldırıldı; güncelleme bilgisi sol üstteki hapta ve alttaki sürüm notları kartında görünür.",
+  "version": "1.4.28",
+  "name": "TileTopia v1.4.28 - Eğitim Haritası, 3B Durum Efektleri & Düşen Bloklar İyileştirmeleri",
+  "releaseNotes": "Macera ve MultiAdventure modlarında 14x14/18x18 yerine temel tuzakları öğreten 15x15 interaktif Eğitim haritası eklendi. Birimlerde tam boy buz bloklu DONDU, dönen yıldızlı SERSEM ve ağ halkalı AĞDA durum efektleri görünür hale getirildi. Destek kuvvet alma bedeli 11⭐ oldu. Düşen Bloklar moduna darbe anında akıcı itme animasyonu, düşürme/hayatta kalma odaklı bot yapay zekâsı ve düşer düşmez patlamayan 2 turluk fitilli hava bombaları eklendi. Ana menüdeki 3B arka plan titreşimleri giderildi.",
   "publishedAt": "2027-01-02",
-  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.27/TileTopia.apk",
+  "apkUrl": "https://github.com/Can3Y5/TileTopia_Surum/releases/download/v1.4.28/TileTopia.apk",
   "exeUrl": ""
 }
